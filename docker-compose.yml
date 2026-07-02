@@ -1,0 +1,13 @@
+services:
+  mine-status:
+    build: .
+    container_name: mine-status
+    restart: unless-stopped
+    environment:
+      - DISCORD_TOKEN=${DISCORD_TOKEN}
+      - APP_ID=${APP_ID}
+      - GUILD_ID=${GUILD_ID}
+    volumes:
+      - data:/app/data
+volumes: 
+  data: 

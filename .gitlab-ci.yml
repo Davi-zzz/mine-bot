@@ -1,0 +1,11 @@
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  tags:
+    - debian-trixie
+  script:
+    - docker compose up -d --build
+  only:
+    - main

@@ -1,0 +1,17 @@
+{
+  "type": "module",
+  "dependencies": {
+    "discord.js": "^14.23.2",
+    "dotenv": "^17.2.3",
+    "node-cron": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "tsc-alias": "^1.8.16",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "start": "node dist/app.js"
+  }
+}
